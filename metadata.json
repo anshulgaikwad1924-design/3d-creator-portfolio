@@ -1,0 +1,6 @@
+{
+  "name": "Anshul - 3D Creator Portfolio",
+  "description": "A high-performance, dark-themed 3D creator portfolio landing page for Anshul featuring immersive visual transitions, magnets, and scroll-revealing text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
